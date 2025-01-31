@@ -1,4 +1,4 @@
-### Directory 구조
+## Directory 구조
 
 ```bash
 |- public
@@ -34,7 +34,7 @@
     |- vote.ts
 ```
 
-### Branch Rule
+## Branch Rule
 ```bash
 feature-{이슈번호}/{작업 내용} # 일반적인 개발
 fix-{이슈번호}/{작업 내용} #QA, 로직 수정
@@ -47,9 +47,9 @@ feature-1/button
 PR 제목이 commit msg
 ```
 
-### Storybook Code Convention
+## Storybook Code Convention
 
-### Component Source Code 예시
+## Component Source Code 예시
 ```tsx
 // components/Button/index.ts
 
